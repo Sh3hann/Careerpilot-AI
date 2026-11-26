@@ -68,22 +68,22 @@ flowchart TD
 
 ```text
 Careerpilot-AI/
-├── app/
-│   ├── (dashboard)/
-│   │   ├── cv-generator/          # ATS resume builder & exporter
-│   │   ├── dashboard/             # Overview & saved assets
-│   │   ├── interview/             # Technical interview simulator
-│   │   ├── portfolio-generator/   # Portfolio builder & live preview
-│   │   └── profile-review/        # Resume & profile auditor
-│   ├── api/                       # NextAuth & AI REST route handlers
-│   ├── login/                     # Sign-in page
-│   └── signup/                    # Registration page
-├── components/                    # AuthProvider, Sidebar & MobileNav
-├── lib/                           # NextAuth config, MongoDB pool & OpenAI proxy
-├── models/                        # Mongoose schemas (User, CV, Portfolio, Interview)
-├── types/                         # NextAuth & domain TypeScript declarations
-├── .env.example
-└── package.json
+â”œâ”€â”€ app/
+â”‚   â”œâ”€â”€ (dashboard)/
+â”‚   â”‚   â”œâ”€â”€ cv-generator/          # ATS resume builder & exporter
+â”‚   â”‚   â”œâ”€â”€ dashboard/             # Overview & saved assets
+â”‚   â”‚   â”œâ”€â”€ interview/             # Technical interview simulator
+â”‚   â”‚   â”œâ”€â”€ portfolio-generator/   # Portfolio builder & live preview
+â”‚   â”‚   â””â”€â”€ profile-review/        # Resume & profile auditor
+â”‚   â”œâ”€â”€ api/                       # NextAuth & AI REST route handlers
+â”‚   â”œâ”€â”€ login/                     # Sign-in page
+â”‚   â””â”€â”€ signup/                    # Registration page
+â”œâ”€â”€ components/                    # AuthProvider, Sidebar & MobileNav
+â”œâ”€â”€ lib/                           # NextAuth config, MongoDB pool & OpenAI proxy
+â”œâ”€â”€ models/                        # Mongoose schemas (User, CV, Portfolio, Interview)
+â”œâ”€â”€ types/                         # NextAuth & domain TypeScript declarations
+â”œâ”€â”€ .env.example
+â””â”€â”€ package.json
 ```
 
 </details>
@@ -133,12 +133,12 @@ npm run build   # Create production build
 
 ## License
 
-Released under the [MIT License](LICENSE) © 2026 [Akil Shehan](https://github.com/Sh3hann).
+Released under the [MIT License](LICENSE) Â© 2026 [Akil Shehan](https://github.com/Sh3hann).
 
 <div align="center">
 
 <a href="https://itzshehan.xyz/"><img src="https://img.shields.io/badge/Portfolio-itzshehan.xyz-f59e0b?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/akil-shehan-b808b340b"><img src="https://img.shields.io/badge/LinkedIn-Akil_Shehan-0077b5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/akil-shehan"><img src="https://img.shields.io/badge/LinkedIn-Akil_Shehan-0077b5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/Sh3hann"><img src="https://img.shields.io/badge/GitHub-@Sh3hann-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
